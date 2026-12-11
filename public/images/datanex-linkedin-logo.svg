@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" fill="#F6F4EF"/>
+  <rect x="112" y="38" width="176" height="176" rx="42" fill="#14161B"/>
+  <path d="M158 163V91L242 163V91" stroke="#FAF8F4" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="242" cy="91" r="11" fill="#EF7850"/>
+  <text x="196" y="291" fill="#14161B" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" text-anchor="middle"><tspan>Data</tspan><tspan dx="-18" fill="#CC5239">Nex</tspan></text>
+  <text x="200" y="328" fill="#68696D" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="4" text-anchor="middle">INTELLIGENCE</text>
+</svg>

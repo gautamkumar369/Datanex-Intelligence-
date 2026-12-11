@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1512" height="256" viewBox="0 0 1512 256" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1512" y2="256" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111318"/>
+      <stop offset=".58" stop-color="#17191F"/>
+      <stop offset="1" stop-color="#202027"/>
+    </linearGradient>
+    <linearGradient id="symbol" x1="168" y1="58" x2="308" y2="198" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F58D53"/>
+      <stop offset="1" stop-color="#D94842"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="0" cy="0" r="1" gradientTransform="matrix(-300 0 0 -230 1430 128)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D94842" stop-opacity=".19"/>
+      <stop offset="1" stop-color="#D94842" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#background)" d="M0 0h1512v256H0z"/>
+  <path fill="url(#warmGlow)" d="M1050 0h462v256h-462z"/>
+  <g stroke="#F6F4EF" stroke-opacity=".075">
+    <circle cx="1400" cy="128" r="87"/>
+    <circle cx="1400" cy="128" r="124"/>
+    <circle cx="1400" cy="128" r="163"/>
+  </g>
+  <circle cx="1400" cy="128" r="7" fill="#EF7850"/>
+  <rect x="168" y="58" width="140" height="140" rx="32" fill="url(#symbol)"/>
+  <path d="M205 165V91l66 74V91" stroke="#FAF8F4" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="271" cy="91" r="9" fill="#14161B"/>
+  <text x="352" y="116" fill="#F8F6F2" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700"><tspan>Data</tspan><tspan fill="#EF7850">Nex</tspan></text>
+  <text x="357" y="146" fill="#E79B7C" font-family="Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="5">INTELLIGENCE</text>
+  <path d="M690 65v126" stroke="#FFFFFF" stroke-opacity=".18"/>
+  <text x="742" y="111" fill="#F6F4EF" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="600">AI-powered data intelligence</text>
+  <text x="742" y="151" fill="#B5B4B8" font-family="Segoe UI,Arial,sans-serif" font-size="17">Analytics · data quality · business intelligence</text>
+</svg>
