@@ -1,4 +1,4 @@
-﻿import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { BrowserRouter, Routes, Route, NavLink, Link, Navigate, useLocation } from "react-router-dom";
 import "./style.css";
@@ -115,7 +115,7 @@ function PageHero({ eyebrow, title, accent, copy, children, art = "wave", compac
 
 function Services() { return <><PageHero compact eyebrow="Services" title="Data Solutions Built for" accent="Smarter Decisions" photo="/images/factory-operations.jpg" photoAlt="Workers coordinating activity on a factory production line" copy="End-to-end data intelligence services to help businesses monitor markets, track competitors, optimize pricing, and drive growth with reliable, actionable data."><Button>Get a Custom Solution <span>→</span></Button><Button outline>▢ &nbsp;Talk to Our Experts</Button></PageHero><section className="content-section service-content"><CardGrid items={serviceData} className="service-feature-grid"/></section><div className="metric-band">{[["5M+","Products Monitored Daily"],["25+","Platforms & Marketplaces"],["100+","Business Clients"],["99.5%","Data Accuracy"],["Real-time","Data Updates"]].map(x=><div key={x[0]}><b>{x[0]}</b><span>{x[1]}</span></div>)}</div></>; }
 
-function Solutions() { return <><PageHero eyebrow="Our Solutions" title="Intelligence for" accent="Every Market" photo="/images/solutions-data-sources.png" photoAlt="Connected retail, marketplace, and product data sources flowing into a central analytics dashboard" copy="End-to-end data intelligence solutions that help businesses monitor markets, track competitors, optimize assortments, and make faster, data-driven decisions." art="solution"><Button to="/book-a-demo">Book a Demo <span>→</span></Button><Button outline>▷ &nbsp;See Solutions in Action</Button></PageHero><section className="content-section"><CardGrid items={solutionData}/></section></>; }
+function Solutions() { return <><PageHero eyebrow="Our Solutions" title="Intelligence for" accent="Every Market" photo="/images/solutions-sources-unsplash.jpg" photoAlt="Computer screen displaying network configuration" copy="End-to-end data intelligence solutions that help businesses monitor markets, track competitors, optimize assortments, and make faster, data-driven decisions." art="solution"><Button to="/book-a-demo">Book a Demo <span>→</span></Button><Button outline>▷ &nbsp;See Solutions in Action</Button></PageHero><section className="content-section"><CardGrid items={solutionData}/></section></>; }
 
 const productData = [["⌑", "Market Intelligence Dashboard", "See product, pricing, and availability signals together in one clear workspace."], ["◇", "Price Monitoring", "Track product prices, promotions, and changes across selected marketplaces."], ["⬡", "Product & Catalog Intelligence", "Build and maintain a standardized catalog with enriched product attributes."], ["⌖", "Availability Tracker", "Monitor stock status and product availability across locations."], ["▥", "Analytics & Reporting", "Explore trends and share business-ready reports with your team."], ["⌘", "Data API & Integrations", "Connect structured product and market data to your existing workflows."]];
 function Products() { return <><PageHero eyebrow="Our Products" title="One Platform for" accent="Market Intelligence" photo="/images/inventory-warehouse.jpg" photoAlt="Organized inventory ready for digital catalog and availability tracking" copy="A connected set of data products to help teams monitor prices, understand product assortments, and track availability across digital markets."><Button to="/book-a-demo">Book a Product Demo <span>→</span></Button><Button outline>Explore the Platform</Button></PageHero><section className="content-section products-content"><div className="products-heading"><span className="section-label">THE DATANEX PLATFORM</span><h2>Everything you need to understand your market</h2><p>Choose the capabilities that fit your workflow and bring them together as your needs grow.</p></div><CardGrid items={productData} className="product-feature-grid"/></section></>; }
@@ -174,8 +174,8 @@ function Simple({ name }) {
       title: "Knowledge for",
       accent: "Better Decisions",
       copy: "Explore practical perspectives on market intelligence, product data, and analytics workflows.",
-      photo: "/images/resources-data-insights.png",
-      photoAlt: "A dark research workspace with an analytics dashboard and data charts",
+      photo: "/images/resources-unsplash.jpg",
+      photoAlt: "A laptop displaying data analysis in a library",
       art: "resources",
       sectionCopy: "Guides and ideas for making better use of business data.",
     },
@@ -183,8 +183,8 @@ function Simple({ name }) {
       title: "A plan shaped",
       accent: "Around Your Needs",
       copy: "Start with the data sources and coverage that matter to your team, then grow your scope over time.",
-      photo: "/images/pricing-intelligence.png",
-      photoAlt: "A laptop showing abstract retail pricing and market analytics",
+      photo: "/images/pricing-unsplash.jpg",
+      photoAlt: "A laptop displaying a data reporting dashboard",
       art: "pricing",
       sectionCopy: "Talk with our team to scope a solution around your products, markets, and update needs.",
     },
