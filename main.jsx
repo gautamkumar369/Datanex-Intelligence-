@@ -111,11 +111,11 @@ function MarketStory() {
 }
 
 function Breadcrumb({ name }) { return <div className="breadcrumb"><Link to="/">Home</Link><span>›</span>{name}</div>; }
-function PageHero({ eyebrow, title, accent, copy, children, art = "wave", compact = false, photo = "/images/factory-operations.jpg", photoAlt = "DataNex industry operations" }) { return <section className={`page-hero ${compact ? "compact" : ""} art-${art}`}><div className="page-hero-copy"><span className="eyebrow"><i>▱</i>{eyebrow}</span><h1>{title}<br/><strong>{accent}</strong></h1><p>{copy}</p><div className="hero-actions">{children}</div></div><div className="page-hero-art page-art-photo"><div className="page-photo-frame"><img src={photo} alt={photoAlt} loading="lazy"/><span className="photo-kicker">DATANEX INTELLIGENCE</span></div></div></section>; }
+function PageHero({ eyebrow, title, accent, copy, children, art = "wave", compact = false, photo = "/images/factory-operations.jpg", photoAlt = "DataNex industry operations" }) { return <section className={`page-hero ${compact ? "compact" : ""} art-${art}`}><div className="page-hero-copy"><span className="eyebrow"><i>▱</i>{eyebrow}</span><h1>{title}<br/><strong>{accent}</strong></h1><p>{copy}</p><div className="hero-actions">{children}</div></div><div className="page-hero-art page-art-photo"><div className={`page-photo-frame photo-${art}`}><img src={photo} alt={photoAlt} loading="lazy"/><span className="photo-kicker">DATANEX INTELLIGENCE</span></div></div></section>; }
 
 function Services() { return <><PageHero compact eyebrow="Services" title="Data Solutions Built for" accent="Smarter Decisions" photo="/images/factory-operations.jpg" photoAlt="Workers coordinating activity on a factory production line" copy="End-to-end data intelligence services to help businesses monitor markets, track competitors, optimize pricing, and drive growth with reliable, actionable data."><Button>Get a Custom Solution <span>→</span></Button><Button outline>▢ &nbsp;Talk to Our Experts</Button></PageHero><section className="content-section service-content"><CardGrid items={serviceData} className="service-feature-grid"/></section><div className="metric-band">{[["5M+","Products Monitored Daily"],["25+","Platforms & Marketplaces"],["100+","Business Clients"],["99.5%","Data Accuracy"],["Real-time","Data Updates"]].map(x=><div key={x[0]}><b>{x[0]}</b><span>{x[1]}</span></div>)}</div></>; }
 
-function Solutions() { return <><PageHero eyebrow="Our Solutions" title="Intelligence for" accent="Every Market" photo="/images/team-collaboration.jpg" photoAlt="A team collaborating around a laptop" copy="End-to-end data intelligence solutions that help businesses monitor markets, track competitors, optimize assortments, and make faster, data-driven decisions." art="solution"><Button to="/book-a-demo">Book a Demo <span>→</span></Button><Button outline>▷ &nbsp;See Solutions in Action</Button></PageHero><section className="content-section"><CardGrid items={solutionData}/></section></>; }
+function Solutions() { return <><PageHero eyebrow="Our Solutions" title="Intelligence for" accent="Every Market" photo="/images/solutions-data-sources.png" photoAlt="Connected retail, marketplace, and product data sources flowing into a central analytics dashboard" copy="End-to-end data intelligence solutions that help businesses monitor markets, track competitors, optimize assortments, and make faster, data-driven decisions." art="solution"><Button to="/book-a-demo">Book a Demo <span>→</span></Button><Button outline>▷ &nbsp;See Solutions in Action</Button></PageHero><section className="content-section"><CardGrid items={solutionData}/></section></>; }
 
 const productData = [["⌑", "Market Intelligence Dashboard", "See product, pricing, and availability signals together in one clear workspace."], ["◇", "Price Monitoring", "Track product prices, promotions, and changes across selected marketplaces."], ["⬡", "Product & Catalog Intelligence", "Build and maintain a standardized catalog with enriched product attributes."], ["⌖", "Availability Tracker", "Monitor stock status and product availability across locations."], ["▥", "Analytics & Reporting", "Explore trends and share business-ready reports with your team."], ["⌘", "Data API & Integrations", "Connect structured product and market data to your existing workflows."]];
 function Products() { return <><PageHero eyebrow="Our Products" title="One Platform for" accent="Market Intelligence" photo="/images/inventory-warehouse.jpg" photoAlt="Organized inventory ready for digital catalog and availability tracking" copy="A connected set of data products to help teams monitor prices, understand product assortments, and track availability across digital markets."><Button to="/book-a-demo">Book a Product Demo <span>→</span></Button><Button outline>Explore the Platform</Button></PageHero><section className="content-section products-content"><div className="products-heading"><span className="section-label">THE DATANEX PLATFORM</span><h2>Everything you need to understand your market</h2><p>Choose the capabilities that fit your workflow and bring them together as your needs grow.</p></div><CardGrid items={productData} className="product-feature-grid"/></section></>; }
@@ -174,16 +174,18 @@ function Simple({ name }) {
       title: "Knowledge for",
       accent: "Better Decisions",
       copy: "Explore practical perspectives on market intelligence, product data, and analytics workflows.",
-      photo: "/images/resources-knowledge.jpg",
-      photoAlt: "A laptop, book, and workspace for exploring ideas and research",
+      photo: "/images/resources-data-insights.png",
+      photoAlt: "A dark research workspace with an analytics dashboard and data charts",
+      art: "resources",
       sectionCopy: "Guides and ideas for making better use of business data.",
     },
     Pricing: {
       title: "A plan shaped",
       accent: "Around Your Needs",
       copy: "Start with the data sources and coverage that matter to your team, then grow your scope over time.",
-      photo: "/images/pricing-shopper.jpg",
-      photoAlt: "A shopper comparing clothing while browsing a store",
+      photo: "/images/pricing-intelligence.png",
+      photoAlt: "A laptop showing abstract retail pricing and market analytics",
+      art: "pricing",
       sectionCopy: "Talk with our team to scope a solution around your products, markets, and update needs.",
     },
     Careers: {
@@ -200,7 +202,7 @@ function Simple({ name }) {
     copy: "Explore DataNex capabilities for product intelligence, market visibility, and better business decisions.",
     photo: "/images/factory-operations.jpg", photoAlt: "DataNex industry operations", sectionCopy: "More details coming soon.",
   };
-  return <><PageHero eyebrow={name} title={page.title} accent={page.accent} copy={page.copy} photo={page.photo} photoAlt={page.photoAlt}><Button to={name === "Pricing" ? "/book-a-demo" : "/contact"}>{name === "Pricing" ? "Discuss Your Plan" : "Talk to Our Team"}</Button></PageHero><section className="content-section simple-section"><h2>{name}</h2><p>{page.sectionCopy}</p></section></>;
+  return <><PageHero eyebrow={name} title={page.title} accent={page.accent} copy={page.copy} photo={page.photo} photoAlt={page.photoAlt} art={page.art || "wave"}><Button to={name === "Pricing" ? "/book-a-demo" : "/contact"}>{name === "Pricing" ? "Discuss Your Plan" : "Talk to Our Team"}</Button></PageHero><section className="content-section simple-section"><h2>{name}</h2><p>{page.sectionCopy}</p></section></>;
 }
 function Footer() { return <footer className="site-footer"><div><Logo/><p>Turning Web Data into Business Intelligence.</p></div><div><b>Explore</b><Link to="/services">Services</Link><Link to="/solutions">Solutions</Link><Link to="/about">About Us</Link></div><div><b>Company</b><Link to="/contact">Contact</Link><Link to="/careers">Careers</Link><Link to="/resources">Resources</Link></div><div><b>Get in touch</b><a href="mailto:contact@datanexintelligence.com">Business enquiries</a><span>Bengaluru, India</span></div><small>© {new Date().getFullYear()} DataNex Intelligence. All rights reserved.</small></footer>; }
 
